@@ -4,16 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eshan Chatterjee: projects</title>
-<meta name="description" content="Projects by Eshan Chatterjee: Naruto Battle Cards, an online card game, and Drive Cleaner, a storage app for Windows.">
+<meta name="description" content="Projects by Eshan Chatterjee: Swarm Strikers, a 3D football game, Naruto Battle Cards, an online card game, and Drive Cleaner, a storage app for Windows.">
 <meta property="og:title" content="Eshan Chatterjee: projects">
-<meta property="og:description" content="A card game you can play with a friend, and a Windows app that shows what is filling your drives.">
+<meta property="og:description" content="Two games you can play with a friend, and a Windows app that shows what is filling your drives.">
 <meta property="og:image" content="https://eshanchatterjee-svg.github.io/images/battle.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2307070f'/><rect x='7' y='6' width='11' height='16' rx='2' fill='%23ff6b00'/><rect x='14' y='10' width='11' height='16' rx='2' fill='%234cc2a0'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#12151a;--soft:#525c68;--page:#e9edf1;--game:#0b0a12;--orange:#ff7a1a;--app:#16191d;--green:#4cc2a0}
+:root{--ink:#12151a;--soft:#525c68;--page:#e9edf1;--game:#0b0a12;--orange:#ff7a1a;--app:#16191d;--green:#4cc2a0;--pitch:#0a1a12;--yellow:#ffe14a}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font:400 1.125rem/1.6 "Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);background:var(--page)}
@@ -30,12 +30,14 @@ h1{font-size:clamp(2.6rem,7.6vw,6rem);margin-top:clamp(3rem,9vw,7rem);max-width:
 .project{padding:clamp(3.5rem,8vw,7rem) 0;color:#eef0f3}
 .game{background:var(--game)}
 .app{background:var(--app)}
+.football{background:var(--pitch)}
 .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
-.app .grid{grid-template-columns:minmax(0,8fr) minmax(0,5fr)}
-.app .shot{order:-1}
+.app .grid,.football .grid{grid-template-columns:minmax(0,8fr) minmax(0,5fr)}
+.app .shot,.football .shot{order:-1}
 h2{font-size:clamp(2.1rem,4.4vw,3.5rem)}
 .game h2{color:var(--orange)}
 .app h2{color:var(--green)}
+.football h2{color:var(--yellow)}
 .project p{margin-top:1.25rem;color:#c3c9d1;max-width:34rem}
 .project strong{color:#fff}
 .shot img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 0 0 1px #ffffff1f,0 30px 70px #0009}
@@ -47,6 +49,7 @@ figcaption{margin-top:.8rem;font-size:.95rem;color:#949daa}
 .links{display:flex;flex-wrap:wrap;gap:.75rem 1.5rem;align-items:center;margin-top:2rem;font-weight:700}
 .button{padding:.75rem 1.4rem;border-radius:8px;text-decoration:none;color:#120a04;background:var(--orange);transition:filter .15s}
 .app .button{background:var(--green);color:#07140f}
+.football .button{background:var(--yellow);color:#14130a}
 .button:hover{filter:brightness(1.12)}
 
 footer{padding:clamp(3rem,7vw,5rem) 0;color:var(--soft)}
@@ -54,8 +57,8 @@ footer a{color:var(--ink);font-weight:700}
 footer p+p{margin-top:.75rem;font-size:.95rem}
 
 @media (max-width:820px){
-  .grid,.app .grid{grid-template-columns:minmax(0,1fr)}
-  .app .shot{order:0}
+  .grid,.app .grid,.football .grid{grid-template-columns:minmax(0,1fr)}
+  .app .shot,.football .shot{order:0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
 </style>
@@ -65,11 +68,30 @@ footer p+p{margin-top:.75rem;font-size:.95rem}
   <div class="wrap">
     <div class="bar"><span>Eshan Chatterjee</span><a href="https://github.com/eshanchatterjee-svg">GitHub</a></div>
     <h1>I make games and tools you can use today.</h1>
-    <p class="intro">So far: a <a href="#game">card game</a> you can play with a friend in the browser, and a <a href="#app">Windows app</a> that shows what is filling your drives.</p>
+    <p class="intro">So far: a <a href="#football">3D football game</a> and a <a href="#game">card game</a> you can play with a friend in the browser, and a <a href="#app">Windows app</a> that shows what is filling your drives.</p>
   </div>
 </header>
 
 <main>
+  <section class="project football" id="football">
+    <div class="wrap grid">
+      <div>
+        <h2>Swarm Strikers</h2>
+        <p>3D football with no referee and <strong>nine special shots</strong>, from a bending banana to a boulder that flattens defenders. Beat four rival teams, or send a friend a room code and play online.</p>
+        <p>Specials can be stopped: tackle the shooter during the wind-up, or time the save as the ball reaches your goal.</p>
+        <p>Made with JavaScript and three.js. The players and stadium are generated in code. Online matches run over WebRTC and Supabase.</p>
+        <div class="links">
+          <a class="button" href="https://eshanchatterjee-svg.github.io/swarm-strikers/">Play the game</a>
+          <a href="https://github.com/eshanchatterjee-svg/swarm-strikers">View the code</a>
+        </div>
+      </div>
+      <figure class="shot">
+        <img src="images/swarm-strikers.jpg" width="1600" height="900" alt="A match in a packed stadium: a giant grey boulder rolls through three defenders in pink striped shirts">
+        <figcaption>Mega Boulder: tackle the shooter early, because nobody saves this one up close.</figcaption>
+      </figure>
+    </div>
+  </section>
+
   <section class="project game" id="game">
     <div class="wrap grid">
       <div>
@@ -86,7 +108,7 @@ footer p+p{margin-top:.75rem;font-size:.95rem}
         </div>
       </div>
       <figure class="shot">
-        <img src="images/battle.jpg" width="1280" height="860" alt="A battle in progress: Naruto, power 97, against Kakashi, power 78, with a wind over lightning bonus and five cards in hand">
+        <img src="images/battle.jpg" width="1280" height="860" loading="lazy" alt="A battle in progress: Naruto, power 97, against Kakashi, power 78, with a wind over lightning bonus and five cards in hand">
         <figcaption>Wind beats Lightning, so Naruto gets 5 bonus damage.</figcaption>
       </figure>
     </div>
