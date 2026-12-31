@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eshan Chatterjee: projects</title>
-<meta name="description" content="Projects by Eshan Chatterjee: Swarm Strikers, a 3D football game, Naruto Battle Cards, an online card game, and Drive Cleaner, a storage app for Windows.">
+<meta name="description" content="Projects by Eshan Chatterjee: Swarm Strikers, a 3D football game with a color blind mode, Naruto Battle Cards, an online card game, and Drive Cleaner, a storage app for Windows.">
 <meta property="og:title" content="Eshan Chatterjee: projects">
 <meta property="og:description" content="Two games you can play with a friend, and a Windows app that shows what is filling your drives.">
 <meta property="og:image" content="https://eshanchatterjee-svg.github.io/images/battle.jpg">
@@ -40,6 +40,8 @@ h2{font-size:clamp(2.1rem,4.4vw,3.5rem)}
 .football h2{color:var(--yellow)}
 .project p{margin-top:1.25rem;color:#c3c9d1;max-width:34rem}
 .project strong{color:#fff}
+.project .perk{padding:1rem 1.25rem;border:2px solid var(--yellow);border-radius:12px;color:#eef0f3}
+.perk strong{display:block;color:var(--yellow);font-size:1.3rem;line-height:1.25;margin-bottom:.3rem}
 .shot img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 0 0 1px #ffffff1f,0 30px 70px #0009}
 figcaption{margin-top:.8rem;font-size:.95rem;color:#949daa}
 
@@ -78,6 +80,7 @@ footer p+p{margin-top:.75rem;font-size:.95rem}
       <div>
         <h2>Swarm Strikers</h2>
         <p>3D football with no referee and <strong>nine special shots</strong>, from a bending banana to a boulder that flattens defenders. Pick one of eight invented nations, each with its own jersey and shots, then beat the other seven or send a friend a room code and play online.</p>
+        <p class="perk"><strong>Built for color blind players too</strong>Turn on Color blind mode and your team is all light, your rivals all dark with a triangle under each player. The teams differ in brightness and shape, so you can tell them apart whichever colors you see.</p>
         <p>Specials can be stopped: tackle the shooter during the wind-up, or time the save as the ball reaches your goal.</p>
         <p>Made with JavaScript and three.js. The players and stadium are generated in code. Online matches run over WebRTC and Supabase.</p>
         <div class="links">
